@@ -1,0 +1,12 @@
+{
+  "system_type": "FullStackApp",
+  "node_count": 3,
+  "expected_nodes": [
+    { "role": "Frontend", "runtime_backend": "Process" },
+    { "role": "Backend", "runtime_backend": "Process" },
+    { "role": "Database", "runtime_backend": "Wasm" }
+  ],
+  "edge_count": 2,
+  "has_data_plan": true,
+  "lifecycle_order": ["Database", "Backend", "Frontend"]
+}

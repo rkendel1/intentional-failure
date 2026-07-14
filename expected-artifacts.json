@@ -1,0 +1,12 @@
+{
+  "files": [
+    { "filename": "manifest.json", "artifact_type": "manifest", "required": true },
+    { "filename": "topology.svg", "artifact_type": "topology", "required": true },
+    { "filename": "failure_overlay.png", "artifact_type": "screenshot", "required": true },
+    { "filename": "healing_diff.svg", "artifact_type": "healing-diff", "required": true },
+    { "filename": "recovered.png", "artifact_type": "screenshot", "required": true },
+    { "filename": "report.html", "artifact_type": "report", "required": true }
+  ],
+  "expects_report": true,
+  "expects_topology": true
+}

@@ -1,0 +1,15 @@
+{
+  "event_sequence": [
+    { "event_type": "session.created", "required": true },
+    { "event_type": "compile.complete", "required": true },
+    { "event_type": "runtime.starting", "required": true },
+    { "event_type": "runtime.failure", "required": true },
+    { "event_type": "healing.started", "required": true },
+    { "event_type": "healing.patch_generated", "required": true },
+    { "event_type": "healing.applied", "required": true },
+    { "event_type": "runtime.restarting", "required": true },
+    { "event_type": "runtime.ready", "required": true }
+  ],
+  "expects_healing": true,
+  "expects_failure": true
+}
